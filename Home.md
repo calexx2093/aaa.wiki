@@ -74,3 +74,9 @@ localhost:8090/evaluacion/api/records GET
 localhost:8090/evaluacion/api/add POST, enviarle el body
 El properties, las direccion de BD esta en Spring Cloud, la direccion esta en el archivo
 properties al cual debe enlazar.
+
+
+
+-------------------
+
+{"name": "", "teachname":"", "salary":""}
